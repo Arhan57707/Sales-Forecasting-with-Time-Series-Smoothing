@@ -32,10 +32,7 @@ The dataset used is a simple time series of sales recorded over regular interval
 ## How to Run
 
 1. Clone this repository:
-    ```
-    git clone https://github.com/yourusername/sales-forecasting-smoothing.git
-    cd sales-forecasting-smoothing
-    ```
+    
 2. Install requirements:
     ```
     pip install pandas numpy matplotlib
@@ -61,4 +58,5 @@ The dataset used is a simple time series of sales recorded over regular interval
 
 - Try larger window sizes (e.g., 5-day, 7-day) and compare results.
 - Use Pandas `.ewm()` for exponential smoothing.
+
 - Apply forecasting to predict future sales
